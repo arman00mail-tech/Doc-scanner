@@ -1,0 +1,6 @@
+{
+  "name": "DocuScan",
+  "description": "Offline-first professional Android Document Scanner, Image Enhancer, Bilingual (English & Bangla) OCR, PDF Creator & Editor, QR/Barcode Studio, and Secure Document Manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

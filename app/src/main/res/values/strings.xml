@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">DocuScan</string>
+    <string name="file_provider_authority" translatable="false">com.aistudio.docuscan.xkmqvr.fileprovider</string>
+</resources>
